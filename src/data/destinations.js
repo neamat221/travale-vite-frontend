@@ -1,0 +1,8 @@
+export const destinations = [
+  { name: "Bali, Indonesia", slug: "bali-indonesia", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85", rating: "4.9", price: "$720", description: "Discover temples, rice terraces, and pristine beaches on the Island of the Gods." },
+  { name: "Santorini, Greece", slug: "santorini-greece", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=85", rating: "4.8", price: "$980", description: "Wander through white-washed villages perched above the deep blue Aegean Sea." },
+  { name: "Swiss Alps", slug: "swiss-alps", image: "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=85", rating: "4.9", price: "$1,240", description: "Breathe in the crisp mountain air and marvel at snow-capped peaks and alpine meadows." },
+  { name: "Kyoto, Japan", slug: "kyoto-japan", image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85", rating: "4.8", price: "$1,080", description: "Step into ancient temples, bamboo groves, and timeless Japanese traditions." },
+  { name: "Dubai, UAE", slug: "dubai-uae", image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=85", rating: "4.7", price: "$640", description: "Experience futuristic architecture, luxury shopping, and golden desert adventures." },
+  { name: "Maldives", slug: "maldives", image: "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=85", rating: "4.9", price: "$1,150", description: "Relax in overwater villas surrounded by turquoise lagoons and coral reefs." }
+];
